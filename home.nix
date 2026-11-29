@@ -29,6 +29,7 @@
     thunar
     inputs.freesmlauncher.packages.${system}.freesmlauncher
     onlyoffice-desktopeditors
+    zathura
 
     #utils
     awww
