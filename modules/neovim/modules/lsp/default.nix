@@ -4,6 +4,7 @@
     ./languages/nix.nix
     ./languages/python.nix
     ./languages/lua.nix
+    ./languages/java.nix
   ];
 
   programs.nvf.settings.vim.lsp = {
