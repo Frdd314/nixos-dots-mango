@@ -6,6 +6,7 @@
     ./blink-cmp.nix
     ./nvim-dap.nix
     ./nvim-lint.nix
+    ./neo-tree.nix
   ];
   programs.nvf = {
     settings.vim = {
