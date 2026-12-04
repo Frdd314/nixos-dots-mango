@@ -9,5 +9,6 @@
     ./spicetify
     ./quickshell
     ./neovim
+    ./direnv
   ];
 }
