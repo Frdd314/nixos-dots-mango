@@ -44,6 +44,7 @@
     rclone
     gh
     libqalculate
+    direnv
 
     #misc
     fastfetch
