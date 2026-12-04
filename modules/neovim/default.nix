@@ -30,9 +30,9 @@
       globals.mapleader = " ";
       keymaps = [
         {
-          key = "<leader>cd";
+          key = "<leader>fd";
           mode = "n";
-          action = "<cmd>Oil<CR>";
+          action = "<cmd>Yazi<CR>";
         }
         {
           key = "<Esc>";

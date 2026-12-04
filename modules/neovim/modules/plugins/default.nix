@@ -7,6 +7,7 @@
     ./nvim-dap.nix
     ./nvim-lint.nix
     ./neo-tree.nix
+    ./yazi-nvim.nix
   ];
   programs.nvf = {
     settings.vim = {
