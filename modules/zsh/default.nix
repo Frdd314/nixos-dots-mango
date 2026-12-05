@@ -1,8 +1,4 @@
-{
-  config,
-  pkgs,
-  ...
-}: {
+{pkgs, ...}: {
   home.packages = with pkgs; [
     zsh-powerlevel10k
   ];
@@ -34,6 +30,8 @@
     };
 
     initContent = ''
+        eval "$(direnv hook zsh)"
+
       [[ ! -f ~/.p10k.zsh ]] || source ~/.p10k.zsh
     '';
   };
