@@ -20,7 +20,8 @@
   home.packages = with pkgs; [
     #apps
     ghostty
-    discord
+    # discord
+    vesktop
     telegram-desktop
     viber
     localsend
