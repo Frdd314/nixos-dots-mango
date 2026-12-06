@@ -31,6 +31,7 @@
     inputs.freesmlauncher.packages.${system}.freesmlauncher
     onlyoffice-desktopeditors
     zathura
+    qimgv
 
     #utils
     awww
@@ -72,6 +73,18 @@
     theme = {
       name = "Adwaita-dark";
       package = pkgs.gnome-themes-extra;
+    };
+  };
+
+  xdg.mimeApps = {
+    enable = true;
+    defaultApplications = {
+      "image/png" = ["qimgv.desktop"];
+      "image/jpeg" = ["qimgv.desktop"];
+      "image/jpg" = ["qimgv.desktop"];
+      "image/webp" = ["qimgv.desktop"];
+      "image/gif" = ["qimgv.desktop"];
+      "image/bmp" = ["qimgv.desktop"];
     };
   };
 
