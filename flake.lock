@@ -368,11 +368,11 @@
         "nixpkgs": "nixpkgs_4"
       },
       "locked": {
-        "lastModified": 1794919665,
-        "narHash": "sha256-4ORg2vApKKBYe0q2wdcxXky6ylSpS8iEHZ2Si7TIXS0=",
+        "lastModified": 1796520516,
+        "narHash": "sha256-3JDA0d+CCYfgbAE7mW0ljL+DaHelJDny+7h66OwU5jc=",
         "owner": "splitshotz",
         "repo": "Vice",
-        "rev": "febbaa015ce78f0eb02e91a1bef5c853bcf5605f",
+        "rev": "4c629049100083a3cd394860499e251da28fde69",
         "type": "github"
       },
       "original": {
