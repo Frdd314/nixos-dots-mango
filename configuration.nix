@@ -32,6 +32,7 @@
   networking.hostName = "nixos-btw";
 
   networking.networkmanager.enable = true;
+  networking.networkmanager.dhcp = "dhcpcd";
 
   time.timeZone = "Europe/Kyiv";
 
