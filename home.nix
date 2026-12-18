@@ -40,8 +40,8 @@
     grim
     slurp
     clipse
-    zip
-    unzip
+    unrar #fuck you rar
+    ouch
     quickshell
     rclone
     gh
