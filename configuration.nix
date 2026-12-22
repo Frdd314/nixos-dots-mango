@@ -26,7 +26,23 @@
   xdg.portal = {
     enable = true;
     extraPortals = [pkgs.xdg-desktop-portal-gtk];
-    config.common.default = "gtk";
+
+    wlr = {
+      enable = true;
+      settings = {
+        screencast = {
+          chooser_type = "simple";
+          chooser_cmd = "${pkgs.slurp}/bin/slurp -f %o -or";
+        };
+      };
+    };
+    config = {
+      mango = {
+        default = ["gtk"];
+        "org.freedesktop.impl.portal.ScreenCast" = ["wlr"];
+        "org.freedesktop.impl.portal.Screenshot" = ["wlr"];
+      };
+    };
   };
 
   networking.hostName = "nixos-btw";
@@ -71,6 +87,7 @@
   };
 
   security.rtkit.enable = true;
+  services.dbus.enable = true;
   services.pipewire = {
     enable = true;
     alsa.enable = true;

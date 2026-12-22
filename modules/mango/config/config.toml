@@ -1,6 +1,7 @@
 monitor_rule=name:HDMI-A-1,width:1920,height:1080,refresh:75
 
 exec_once=awww-daemon
+exec_once=dbus-update-activation-environment --systemd WAYLAND_DISPLAY XDG_CURRENT_DESKTOP=mango
 
 xkb_rules_layout=us,ru,ua
 bind=ALT,shift_l,switch_keyboard_layout
