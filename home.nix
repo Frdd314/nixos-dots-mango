@@ -20,7 +20,6 @@
   home.packages = with pkgs; [
     #apps
     ghostty
-    # discord
     vesktop
     telegram-desktop
     viber

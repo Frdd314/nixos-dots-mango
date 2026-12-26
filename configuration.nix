@@ -50,6 +50,8 @@
   networking.networkmanager.enable = true;
   networking.networkmanager.dhcp = "dhcpcd";
 
+  zramSwap.enable = true;
+
   time.timeZone = "Europe/Kyiv";
 
   services.printing.enable = true;
